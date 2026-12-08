@@ -1,4 +1,4 @@
-#### Ingredients:
+## Ingredients:
 
 - 8 ounces almond paste
 - 1 cup unsalted butter, softened
@@ -12,29 +12,22 @@
 - 8 ounces semi-sweet chocolate chips
 - 2 tablespoons unsalted butter
 
-#### Instructions:
+## Instructions:
 
 1. **Preheat the Oven:**
    Preheat your oven to 350°F (175°C). Grease and line three 9x9-inch baking pans with parchment paper.
-
 2. **Prepare the Almond Paste:**
    Grate the almond paste using a box grater. This helps it incorporate into the batter more easily.
-
 3. **Cream Butter and Sugar:**
    In a large bowl, beat together the softened butter and sugar until light and fluffy.
-
 4. **Add Almond Paste:**
    Add the grated almond paste to the butter and sugar mixture. Beat until well combined.
-
 5. **Add Egg Yolks and Almond Extract:**
    Beat in the egg yolks one at a time, ensuring each yolk is fully incorporated. Add almond extract and mix well.
-
 6. **Sift Dry Ingredients:**
    In a separate bowl, sift together the flour and salt.
-
 7. **Combine Wet and Dry Ingredients:**
    Gradually add the sifted dry ingredients to the wet ingredients, mixing until just combined.
-
 8. **Beat Egg Whites:**
    In another clean, dry bowl, beat the egg whites until stiff peaks form.
 
